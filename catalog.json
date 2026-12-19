@@ -1,4 +1,76 @@
 {
   "schemaVersion": 1,
-  "mods": []
+  "mods": [
+    {
+      "id": "real-world-2026",
+      "type": "FullMod",
+      "name": "Real World 2026",
+      "creator": "Diego Miranda",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-19",
+      "shortDescription": "Full mod with real data",
+      "description": "Full mod with real data, including real world artists, producers, songwriters, venues and more!",
+      "downloadUrl": "https://github.com/mirandafdiego/streaming-race-mods/releases/download/mod-real-world-2026-0fa8807e2d33-6e60f6b9/real-world-2026.zip",
+      "sha256": "0fa8807e2d3312b7cf5ab8e13a79c362fee46ae0219d4930517d87c37a23680f",
+      "sizeBytes": 346337,
+      "counts": [
+        {
+          "type": "Artists",
+          "count": 1400
+        },
+        {
+          "type": "Directors",
+          "count": 176
+        },
+        {
+          "type": "WritersProducers",
+          "count": 291
+        },
+        {
+          "type": "MusicNames",
+          "count": 23348
+        },
+        {
+          "type": "Themes",
+          "count": 308
+        },
+        {
+          "type": "Labels",
+          "count": 40
+        },
+        {
+          "type": "Studios",
+          "count": 50
+        },
+        {
+          "type": "Venues",
+          "count": 1406
+        },
+        {
+          "type": "Festivals",
+          "count": 168
+        },
+        {
+          "type": "Awards",
+          "count": 31
+        },
+        {
+          "type": "AwardsCategories",
+          "count": 516
+        },
+        {
+          "type": "TVShows",
+          "count": 640
+        },
+        {
+          "type": "Movies",
+          "count": 500
+        },
+        {
+          "type": "Sponsors",
+          "count": 82
+        }
+      ]
+    }
+  ]
 }
