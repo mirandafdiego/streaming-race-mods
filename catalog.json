@@ -128,6 +128,25 @@
           "count": 400
         }
       ]
+    },
+    {
+      "id": "labels-2002",
+      "type": "Labels",
+      "name": "Real Labels 2002",
+      "creator": "Imperator",
+      "version": "1.0.0",
+      "releaseDate": "2026-07-06",
+      "shortDescription": "THE DAWN OF STREAMING",
+      "description": "Mod with real world labels with 2002 data",
+      "downloadUrl": "https://github.com/mirandafdiego/streaming-race-mods/releases/download/mod-labels-2002-f623ee2afbd1-2ec86fa2/labels-2002.zip",
+      "sha256": "f623ee2afbd145c418bdafb78f2467618942526292c01208c175c2dac7eb8350",
+      "sizeBytes": 5170,
+      "counts": [
+        {
+          "type": "Labels",
+          "count": 43
+        }
+      ]
     }
   ]
 }
