@@ -90,6 +90,25 @@
           "count": 100
         }
       ]
+    },
+    {
+      "id": "kpop-jpop",
+      "type": "Artists",
+      "name": "K-Pop + J-Pop",
+      "creator": "joshua",
+      "version": "1.0.0",
+      "releaseDate": "2026-08-20",
+      "shortDescription": "Only K-Pop and J-Pop artists",
+      "description": "K-pop + J-pop artists only from the real world mod with adjusted popularity",
+      "downloadUrl": "https://github.com/mirandafdiego/streaming-race-mods/releases/download/mod-kpop-jpop-52ec4a17a369-cc342647/kpop-jpop.zip",
+      "sha256": "52ec4a17a36959325542390dd2ff166f11e24cf7595cf141fff190a3d0bdb291",
+      "sizeBytes": 9931,
+      "counts": [
+        {
+          "type": "Artists",
+          "count": 123
+        }
+      ]
     }
   ]
 }
