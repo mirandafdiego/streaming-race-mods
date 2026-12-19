@@ -109,6 +109,25 @@
           "count": 123
         }
       ]
+    },
+    {
+      "id": "real-world-2002",
+      "type": "Artists",
+      "name": "Real World 2002",
+      "creator": "Imperator",
+      "version": "1.0.0",
+      "releaseDate": "2026-07-06",
+      "shortDescription": "THE DAWN OF STREAMING",
+      "description": "Mod with real artists with 2002 data",
+      "downloadUrl": "https://github.com/mirandafdiego/streaming-race-mods/releases/download/mod-real-world-2002-997c19122cce-6b89a330/real-world-2002.zip",
+      "sha256": "997c19122ccefcf5037ec2fd01c2984059c520a75adeab82847ed56063ffad14",
+      "sizeBytes": 38435,
+      "counts": [
+        {
+          "type": "Artists",
+          "count": 400
+        }
+      ]
     }
   ]
 }
