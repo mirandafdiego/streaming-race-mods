@@ -147,6 +147,77 @@
           "count": 43
         }
       ]
+    },
+    {
+      "id": "fake-database",
+      "type": "FullMod",
+      "name": "Default Database",
+      "creator": "Diego Miranda",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-19",
+      "shortDescription": "Default database with fictitious data",
+      "description": "Default database with fictitious data",
+      "downloadUrl": "https://github.com/mirandafdiego/streaming-race-mods/releases/download/mod-fake-database-ed9f03dd7103-9db9f804/fake-database.zip",
+      "sha256": "ed9f03dd71031d37996ef783785b31e820c90b4d0ecd7316ef966c7a265b6082",
+      "sizeBytes": 264777,
+      "counts": [
+        {
+          "type": "Artists",
+          "count": 391
+        },
+        {
+          "type": "Directors",
+          "count": 116
+        },
+        {
+          "type": "WritersProducers",
+          "count": 254
+        },
+        {
+          "type": "MusicNames",
+          "count": 23348
+        },
+        {
+          "type": "Themes",
+          "count": 308
+        },
+        {
+          "type": "Labels",
+          "count": 40
+        },
+        {
+          "type": "Studios",
+          "count": 50
+        },
+        {
+          "type": "Venues",
+          "count": 1406
+        },
+        {
+          "type": "Festivals",
+          "count": 28
+        },
+        {
+          "type": "Awards",
+          "count": 25
+        },
+        {
+          "type": "AwardsCategories",
+          "count": 516
+        },
+        {
+          "type": "TVShows",
+          "count": 640
+        },
+        {
+          "type": "Movies",
+          "count": 300
+        },
+        {
+          "type": "Sponsors",
+          "count": 40
+        }
+      ]
     }
   ]
 }
