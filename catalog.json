@@ -71,6 +71,25 @@
           "count": 82
         }
       ]
+    },
+    {
+      "id": "100-artists",
+      "type": "Artists",
+      "name": "Top 100 Artists",
+      "creator": "Henry",
+      "version": "1.0.0",
+      "releaseDate": "2026-09-03",
+      "shortDescription": "Only 100 real artists",
+      "description": "Artists mod with 100 artists, including DJs, Korean, Japanese and Chinese acts (with unedited popularity)",
+      "downloadUrl": "https://github.com/mirandafdiego/streaming-race-mods/releases/download/mod-100-artists-ec87a17f86a7-3eb8cf87/100-artists.zip",
+      "sha256": "ec87a17f86a7caa4489edd1d82c02b952cfe582acc15bbe7377c65ae73bb8019",
+      "sizeBytes": 10237,
+      "counts": [
+        {
+          "type": "Artists",
+          "count": 100
+        }
+      ]
     }
   ]
 }
